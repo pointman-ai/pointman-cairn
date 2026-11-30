@@ -4,7 +4,7 @@
 [extension]
 id = "cairn"
 name = "Cairn"
-version = "0.3.0"
+version = "0.3.1"
 node = ">=0.6,<1"
 publisher = "pointman-ai"
 summary = "Your project manager: turns asks into epics and tasks with owners and real dates, and keeps them true."
